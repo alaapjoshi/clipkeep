@@ -1,4 +1,4 @@
-SRC = Sources/History.swift Sources/main.swift
+SRC = $(wildcard Sources/*.swift)
 APP = .build/Clipkeep.app
 
 .PHONY: install run test lint
