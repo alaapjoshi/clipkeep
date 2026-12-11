@@ -1,0 +1,12 @@
+{
+  "title": "Clipkeep",
+  "eyebrow": "macOS menu bar app",
+  "tagline": "Find and reuse recent text copies from your Mac menu bar.",
+  "chips": ["Swift", "AppKit", "Foundation", "Make"],
+  "accent": "#79DFFF",
+  "stats": [
+    ["50", "history entries"],
+    ["109", "lines of Swift"],
+    ["5", "self-test assertions"]
+  ]
+}
